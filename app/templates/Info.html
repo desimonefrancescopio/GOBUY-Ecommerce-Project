@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+
+    <title>GOBUY</title>
+  </head>
+  <body style="background-color:#222529;">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><img src="https://cdn-icons-png.flaticon.com/512/7163/7163519.png" alt="" width="30" height="30" class="d-inline-block align-text-top">
+          GOBUY</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDarkDropdown" aria-controls="navbarNavDarkDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDarkDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="Menu" id="navbarDarkDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDarkDropdownMenuLink">
+            <li><a class="dropdown-item" href="/Schemi">Schemi</a></li>
+            <li><a class="dropdown-item" href="/Database">Database</a></li>
+            <li><a class="dropdown-item" href="Query">Query</a></li>
+            <li><a class="dropdown-item" href="Info">Info</a></li>
+          </ul>
+        </li>
+      </ul>
+      <font color="white">
+        <p class="text m-2">Info</p>
+      </font>
+    </div>
+  </div>
+</nav>
+  <p class="text-center fs-1" style="color:white;">Info</p>
+<center>
+<div class="card border-white mb-3" style="max-width: 70rem; background-color:#222529;">
+  <div class="card-body" style="color:white;" align="left">
+    <h5 class="card-title">L'idea</h5>
+    <p class="card-text">Database per la gestione di un e-commerce di un brand di abbigliamento:
+Il nostro progetto nasce in seguito all’incontro con il Proprietario e Manager di un brand di abbigliamento ecosostenibile, che si occupa di creare capi d’abbigliamento utilizzando un innovativo processo di lavaggio, asciugatura e invecchiamento totalmente naturale e di elevata qualità.
+Data la grande evoluzione del settore del commercio elettronico è nata la necessità, da parte di questo brand di abbigliamento, di incrementare le vendite sfruttando un e-commerce, e per gestire al meglio tutte le attività e i processi che sono alla base di esso, abbiamo pensato di implementare un database.
+Basandoci su quelle che sono state le richieste, abbiamo creato una prima bozza di modello E-R individuando ,così, le entità principali. 
+Il punto di partenza per l’acquisizione dei beni primari per il processo produttivo dei capi d’abbigliamento è l’entità “Fabbrica”, da cui saranno acquistate le materie prime e dunque è collegata all’entità “Materia” in una relazione molti a molti in quanto una fabbrica può fornire una o più materie prime e ,ugualmente, una materia prima può essere fornita da una o più fabbriche. 
+Il passaggio successivo all’acquisizione della materia prima è quello del trasferimento di quest’ultima, per cui è necessario introdurre all’interno del diagramma l’entità “Spedizione”,con cui si intende la spedizione associata agli articoli ricevuti dalla fabbrica , che si collega all’entità “Materia”, la relazione sarà di 1,N da entrambe le parti poiché una materia prima può essere contenuta in una o più spedizioni e una spedizione può contenere una o più materie prime.  Quindi vediamo la nascita di una nuova relazione tra le due entità “Spedizione” e “Laboratorio”, tra le quali intercorre un rapporto di uno a molti ad una ed una sola, in quanto un’unica spedizione può arrivare ad un solo laboratorio, inteso come il luogo in cui la materia prima subirà alcune fasi di lavorazione che porteranno al prodotto finito. 
+A questo punto si passa ad una fase aziendale diversa da quella di produzione e si vanno a considerare quelli che sono gli elementi
+ che riguardano l’aspetto del marketing e della comunicazione con il cliente. 
+Abbiamo quindi definito l’entità “Prodotto” , considerato come il prodotto finito, ottenuto in seguito alle fasi di lavorazione, e quindi pronto alla vendita, inoltre, il “Prodotto” viene diviso in base al proprio id, ovvero, a id pari corrispondono prodotti maschili e ad id dispari corrispondono prodotti femminili. 
+La relazione esistente tra “Prodotto” e “Laboratorio” è di uno a molti, in quanto un laboratorio può realizzare uno o più prodotti mentre ciascun prodotto può essere realizzato da un unico laboratorio. 
+Il “Prodotto” nasce come punto d’incontro tra quello che è il cliente e quella che è l’attività stessa, per cui ora guardiamo il modello con un’ottica diversa, orientata, quindi , alla vendita del prodotto, ragione per cui nasce l’entità “Magazzino”, che è il luogo fisico in cui il prodotto finito verrà esposto e potrà essere acquistato dai clienti, inoltre, in un magazzino potranno essere inseriti uno o più prodotti e un prodotto potrà essere inserito in uno o più magazzini, da cui la relazione molti a molti tra “Prodotto” e “Magazzino”. 
+Oltre all’esposizione e quindi all’eventuale acquisto del prodotto in magazzino, quest’ultimo può essere acquistato anche tramite il sito internet dando così vita all’entità “Ordine”, la prima relazione che possiamo notare con “Ordine” riguarda quella di uno o più “Prodotti” che possono essere contenuti in zero o più “Ordini”e viceversa un “Ordine” può contenere uno o più prodotti, al momento dell’acquisto di un prodotto, ad ognuno degli ordini sarà associata una ed una sola “Fattura”, da cui la relazione uno ad uno tra ‘Ordini’ e ‘Fattura’.
+Il passaggio finale che porta alla ricezione dell’ordine da parte del cliente consiste in una Spedizione , per cui vediamo la nascita di due nuove entità, ovvero, ‘Cliente’ e ‘Shipment’, con shipment intendiamo la spedizione dell’ordine da parte dell’azienda al cliente finale, per ognuna di esse sarà associato un unico ordine e ad un ordine sarà associata un’unica spedizione, dato che un “Ordine” dovrà essere effettuato da un “Cliente” e al contrario un ‘Ordine’ è effettuato da un unico ‘Cliente’ , viene così spiegata la relazione esistente tra cliente e ordine di uno a molti.
+Per quanto concerne la parte manageriale sarà possibile interrogare il database per gestire ordini effettuati al fornitore,
+
+controllare lo stato della spedizione e inserire i prodotti finiti all’interno del magazzino così da tenere traccia della loro disponbilità. 
+Per quanto riguarda invece l’interfaccia utente sarà possibile tenere traccia degli ordini effettuati dal cliente, gestire i metodi di pagamento e controllare lo stato della spedizione da noi al cliente.</p>
+  </div>
+</center>
+
+  </div>
+  <div class="accordion m-5" id="accordionExample">
+  {% for post in posts %}
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        {{ post.titolo }}
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        {{ post.info }}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+  </body>
+</html>

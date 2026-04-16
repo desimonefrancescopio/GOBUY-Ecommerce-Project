@@ -1,0 +1,17 @@
+#DATI
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Warehouse Belvedere', '8039523913', 'hbrooke0@uol.com.br', 'Brickson Park', '414', 'Al Ghandūrah', '66558');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Fabbricato Stoffa', '8126989544', 'gdrewes1@sfgate.com', 'Cody', '8300', 'Babakandesa', '84086');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Appia Antica Seta', '9871510023', 'ebletcher2@barnesandnoble.com', 'Prairie Rose', '0', 'Jianguang', '53097');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Cemento Coperta', '4653271589', 'kswinford3@nature.com', 'Barnett', '972', 'Teslić', '39437');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Scattman Dressing World', '3062133365', 'kbirkenhead4@amazon.co.uk', 'Summit', '21161', 'São Tomé', '22478');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('LeChucks scarf', '2317212504', 'abrameld5@squarespace.com', 'Waywood', '69', 'Jiangkou', '85429');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Jack & Elwood', '4508690313', 'nlebarr6@tuttocitta.it', 'Katie', '8', 'Shizuishan', '67057');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Barbacappotto', '4911526017', 'nnodes7@rambler.ru', '2nd', '645', 'Laoag', '43403');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Armadio Magico', '9879145271', 'selener8@freewebs.com', 'Kenwood', '0265', 'Batutulis', '90501');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Stardust', '1936016403', 'wspoerl9@phoca.cz', 'Pine View', '68617', 'Żelistrzewo', '65869');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Quadratum', '4787154511', 'wbraddona@nymag.com', 'Raven', '564', 'Svalöv', '98222');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Bandana Milos', '3901245986', 'kmcgeneayb@cornell.edu', 'Kinsman', '0849', 'Ibara', '57824');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Tappeto del Drugo', '2343267637', 'cgallehockc@washington.edu', 'Mayer', '50558', 'Xihu', '04843');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Magazzino Fontana', '2292931651', 'gbiddlestoned@wikipedia.org', 'Riverside', '5587', 'Neklyudovo', '46735');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('Mandarino', '4185540862', 'rgolsone@google.nl', 'Havey', '1579', 'Melfi', '38322');
+insert into MAGAZZINO (NomeMagazzino, Telefono, Email, Via, NumeroCivico, Città, CAP) values ('U got that', '7644533872', 'ssigarsf@fema.gov', 'Golf Course', '52', 'Suya', '24137');

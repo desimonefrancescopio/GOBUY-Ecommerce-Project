@@ -1,0 +1,7 @@
+---------------------------
+----------READ ME----------
+--GRUPPO 5--BASI DATI
+###########################
+- Inserire i dati presenti nella cartella "Dati" all'interno del database Ecommerce
+- In Artefatti/Fact Table sono presenti la tabella, il codice SQL per estrarre la Fact Table e il File excel per le analitiche OLAP
+- In Artefatti/MongoDB_Cliente è presente sia la tabella esportata da Mysql che lo script per ottenerla

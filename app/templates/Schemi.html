@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+
+    <title>GOBUY</title>
+  </head>
+
+  <body style="background-color:#222529;">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><img src="https://cdn-icons-png.flaticon.com/512/7163/7163519.png" alt="" width="30" height="30" class="d-inline-block align-text-top">
+          GOBUY</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDarkDropdown" aria-controls="navbarNavDarkDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDarkDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="Menu" id="navbarDarkDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDarkDropdownMenuLink">
+            <li><a class="dropdown-item" href="/Schemi">Schemi</a></li>
+            <li><a class="dropdown-item" href="/Database">Database</a></li>
+            <li><a class="dropdown-item" href="Query">Query</a></li>
+            <li><a class="dropdown-item" href="Info">Info</a></li>
+          </ul>
+        </li>
+      </ul>
+      <font color="white">
+        <p class="text m-2">Schemi</p>
+      </font>
+    </div>
+  </div>
+</nav>
+  <p class="text-center fs-1" style="color:white;">STRUTTURA DB</p>
+<center>
+<div class="card text-white bg-secondary mb-3" style="max-width: 70rem;" align="left">
+  <div class="card-body" >
+    <h5 class="card-title" style="color: DarkRed">DIAGRAMMA EER</h5>
+    <p class="card-text"><small>In seguito alle richieste del manager del brand di abbigliamento ‘Go Buy’ e alla revisione del modello ER si è giunti alla progettazione del seguente modello EER in  cui sono stati inseriti tutti gli attributi necessari. La realizzazione del modello EER segue il processo volto ad ottenere i capi d’abbigliamento partendo dall’acquisizione delle materie prime, il punto di partenza è rappresentato dall’entità “Fabbrica”, da cui saranno acquistate le materie prime e dunque è collegata all’entità “Materia” in una relazione molti a molti. Il passaggio successivo all’acquisizione della materia prima è quello del trasferimento di quest’ultima, per cui è necessario introdurre all’interno del diagramma l’entità “Spedizione”,con cui si intende la spedizione associata agli articoli ricevuti dalla fabbrica , che si collega all’entità “Materia”, la relazione sarà di 1,N da entrambe le parti.Quindi vediamo la nascita di una nuova relazione tra le due entità “Spedizione” e “Laboratorio”, tra le quali intercorre un rapporto di uno a molti ad una ed una sola, in quanto un’unica spedizione può arrivare ad un solo laboratorio, inteso come il luogo in cui la materia prima subirà alcune fasi di lavorazione che porteranno al prodotto finito. A questo punto si passa all’aspetto del marketing e della comunicazione con il cliente. Abbiamo quindi definito l’entità “Prodotto” , considerato come il prodotto finito, ottenuto in seguito alle fasi di lavorazione, e quindi pronto alla vendita, la relazione che intercorre tra “Prodotto” e “Laboratorio” è di uno a molti. I prodotti verranno esposti in diversi shop, ragione per cui nasce l’entità “Magazzino” che è in relazione molti a molti con l’entità “Prodotto”. Il prodotto, inoltre, può essere acquistato anche tramite il sito internet dando così vita all’entità “Ordine”, la prima relazione che possiamo notare con “Ordine” riguarda quella di uno o più “Prodotti” che possono essere contenuti in zero o più “Ordini”e viceversa un “Ordine” può contenere uno o più prodotti e ad ognuno degli ordini sarà associata una ed una sola “Fattura”, da cui la relazione uno ad uno tra “Ordini”e “Fattura”.
+Infine l’ordine dovrà essere spedito ai clienti  per cui nascono due nuove entità, ovvero, ‘Cliente’ e “Shipment”, per ognuna di esse sarà associato un unico ordine e ad un ordine sarà associata un’unica spedizione, un “Ordine” dovrà essere effettuato da un “Cliente” e la relazione che intercorre tra qle due entità è di uno a molti.</small>
+
+  </div>
+  <img class="card-img-bottom" src="{{url_for('static', filename='0-EER_model.drawio.png')}}" alt="Diagramma eer">
+</div>
+</center>
+
+
+  <center>
+<div class="card text-white bg-secondary mb-3" style="max-width: 75rem;" align="left">
+  <div class="row g-0">
+    <div class="col-md-5">
+      <div class="card-body" >
+        <h5 class="card-title" style="color: DarkRed">MODELLO LOGICO</h5>
+        <p class="card-text"><small>In seguito alla progettazione del modello EER siamo passati al seguente modello relazionale, in cui i dati vengono rappresentati sotto forma di relazioni, dove per relazione, si intende una tabella di dati bidimensionale che ha un nome univoco e in cui sono inseriti i campi chiave.
+Le chiavi possono essere di due tipi, ovvero, chiavi primarie e chiavi esterne, le chiavi primarie , che sono rappresentate con una linea continua, identificano in modo univoco la relazione mentre le chiavi esterne, sono attributi in una relazione che fungono da chiave primaria di un’altra relazione e vengono rappresentate con una linea tratteggiata. All’interno del modello relazionale per mantenere l’accuratezza e l’integrità dei dati vengono introdotti alcuni tipi di vincoli, tra cui i vincoli di integrità referenziale che sono rappresentati dalle linee che collegano le chiavi esterne alle chiavi primarie. Infine, in questo modello vediamo la nascita di due nuove relazione ovvero, ‘Lotto’, che nasce dal mapping della relazione molti a molti tra ‘Fabbrica’ e ‘Materia’ e ‘Texture’ che nasce dalla scomposizione dell’attributo multivalore ‘motivo’ che si trova nell’entità ‘Prodotto’.</small></p>
+      </div>
+    </div>
+    <div class="col-md-7" >
+      <img src="{{url_for('static', filename='0-Modello_Logico.drawio.png')}}" class="img-fluid rounded-start" alt="...">
+    </div>
+  </div>
+</div>
+</center>
+
+
+<center>
+<div class="card text-white bg-secondary mb-3" style="max-width: 70rem;" align="left">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <div class="card-body" >
+        <h5 class="card-title" style="color: DarkRed">USAGE MAP</h5>
+        <p class="card-text"><small>In base ai relativi accessi effettuati, per migliorare il database si è deciso di stilare una Usage Map per mostrare le transazioni e dati raccolti in un intervallo di tempo di 3 mesi.
+Come si denota, gli accessi esterni riguardano 4 entità, quali:<br>
+⦁ Fabbrica con 300 accessi con le sue 20 istanze<br>
+⦁ Laboratorio con 33 accessi con le sue 10 istanze<br>
+⦁ Magazzino con 50 accessi con le sue 16 istanze<br>
+⦁ Cliente con 800 accessi con le sue 250 istanze</small></p>
+
+      </div>
+    </div>
+    <div class="col-md-8" >
+      <img src="{{url_for('static', filename='usageMap.png')}}" class="img-fluid rounded-start" alt="Usage map">
+    </div>
+  </div>
+</div>
+</center>
+
+  <center>
+<div class="card text-white bg-secondary mb-3" style="max-width: 70rem;" align="left">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <div class="card-body" >
+        <h5 class="card-title" style="color: DarkRed">TABELLA PIVOT</h5>
+        <p class="card-text"><small>La seguente tabella ha lo scopo di comparare i costi di produzione con i prezzi in retail.
+          <br>In particolare in questo esempio filtriamo lo stato della spedizione quando risulta essere "Consegnato" nell'anno 2021 per i prodotti il cui ID inizia per "1".
+          <br>Oltre la tabella che ci mostra i risultati, abbiamo anche il grafico, che ci mostra in maniera più intuitiva i ricavi dell'azienda su ogni singolo prodotto.
+        <br>Sull'asse delle ascisse abbiamo i prezzi in "€" mentre sull'asse delle ordinate abbiamo l'ID dei prodotti.
+        <br>In arancione la somma dei prezzi in retail mentre in azzurro abbiamo i costi di produzione.
+        <br>Accedendo al file excel è possibile filtrare i dati per avere delle visualizzazioni specifiche.</small></p>
+      </div>
+    </div>
+    <div class="col-md-8" >
+      <img src="{{url_for('static', filename='TABELLA PIVOT.png')}}" class="img-fluid rounded-start" alt="..." style="max-width: 20rem;">
+      <img src="{{url_for('static', filename='GRAFICO.png')}}" class="img-fluid rounded-start" alt="...">
+    </div>
+  </div>
+</div>
+</center>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+  </body>
+</html>
+

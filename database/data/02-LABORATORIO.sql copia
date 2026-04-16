@@ -1,0 +1,10 @@
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('022027477618607', 'Giggs', '7554924887', 'bwhyman0@webs.com', 'Mosinee', '771', 'Tournai', '85047');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('695722369846101', 'KlimpShop', '7592319165', 'sklimp1@globo.com', 'Blue Bill Park', '20495', 'Pasarbaru', '97863');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('248532897917837', 'Dougan', '3315700506', 'adougan2@networkadvertising.org', 'Independence', '3', 'Martil', '45926');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('067110592599192', 'Drusden', '1254900496', 'adi3@smugmug.com', 'Hansons', '7526', 'Santa Elena', '31227');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('289030011828070', 'Barritt', '4929676943', 'cbarritt4@yahoo.com', 'Burning Wood', '4', 'Alegre', '33376');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('255149303682104', 'Rummin', '6781402277', 'rrummin5@mlb.com', 'Village Green', '472', 'Erdu', '19943');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('329541486732675', 'Scantlebury', '3662128608', 'oscantlebury6@theguardian.com', 'Porter', '2', 'Murcki', '90084');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('146361706665826', 'Newiss', '7355116710', 'lnewiss7@tmall.com', 'Bultman', '2615', 'Pentéli', '75882');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('581194452583097', 'Heinschke', '5617380344', 'dheinschke8@toplist.cz', 'Dunning', '65288', 'Ussuriysk', '70543');
+insert into LABORATORIO (IDLaboratorio, Nome, Telefono, Email, Via, NumeroCivico, Città, Cap) values ('421204114082619', 'Bluschke', '9312025012', 'pbluschke9@simplemachines.org', 'Barnett', '77553', 'Ubá', '45503');
